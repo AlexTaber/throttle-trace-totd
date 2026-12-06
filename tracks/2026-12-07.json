@@ -1,0 +1,5040 @@
+{
+	"ads": true,
+	"building_color": "ff0000ff",
+	"building_shade": 0.64,
+	"climate": 0,
+	"dirt_color": "8f6e4aff",
+	"dirt_shade": 0.5,
+	"drs_sections": [
+		{
+			"detection_progress": 319.015472412109,
+			"start_progress": 0.0
+		},
+		{
+			"detection_progress": 1407.60119586772,
+			"start_progress": 1175.64441367436
+		}
+	],
+	"flying_lap_offset": 616.105531746826,
+	"force_lights_on": false,
+	"grass_color": "00bb1aff",
+	"grass_shade": 0.9,
+	"has_custom_racing_line": true,
+	"horizon_id": "city_mountains",
+	"horizon_offset": 0.31,
+	"horizon_repeat": 4,
+	"horizon_rotation": 0.0,
+	"horizon_shade": 0.38,
+	"horizon_tint": "3d3d3dff",
+	"id": "b08ba017-2abe-4db8-b5dd-bb55232cfcb0",
+	"is_loop": true,
+	"iso_cam_angle": 0.0,
+	"landscape_base_material": 0,
+	"landscape_position_x": 0.0,
+	"landscape_position_z": 0.0,
+	"landscape_regions": [
+		{
+			"hole": [],
+			"points": [
+				[
+					278.0,
+					84.0,
+					0.0
+				],
+				[
+					304.0,
+					96.0,
+					0.0
+				],
+				[
+					300.0,
+					148.0,
+					0.0
+				],
+				[
+					228.0,
+					146.0,
+					0.0
+				],
+				[
+					260.0,
+					132.0,
+					0.0
+				],
+				[
+					274.0,
+					108.0,
+					0.0
+				]
+			],
+			"skirt": 0.0,
+			"surface_material": 2
+		},
+		{
+			"hole": [],
+			"points": [
+				[
+					-84.0,
+					30.0,
+					0.0
+				],
+				[
+					-92.0,
+					-4.0,
+					0.0
+				],
+				[
+					-44.0,
+					20.0,
+					0.0
+				],
+				[
+					-20.0,
+					30.0,
+					0.0
+				],
+				[
+					-2.0,
+					30.0,
+					0.0
+				],
+				[
+					-12.0,
+					60.0,
+					0.0
+				]
+			],
+			"skirt": 0.0,
+			"surface_material": 2
+		},
+		{
+			"hole": [],
+			"points": [
+				[
+					-352.0,
+					6.0,
+					0.0
+				],
+				[
+					-382.0,
+					-46.0,
+					0.0
+				],
+				[
+					-350.0,
+					-86.0,
+					0.0
+				],
+				[
+					-276.0,
+					-106.0,
+					0.0
+				],
+				[
+					-244.0,
+					-88.0,
+					0.0
+				],
+				[
+					-296.0,
+					-78.0,
+					0.0
+				],
+				[
+					-340.0,
+					-60.0,
+					0.0
+				],
+				[
+					-352.0,
+					-40.0,
+					0.0
+				],
+				[
+					-332.0,
+					-14.0,
+					0.0
+				],
+				[
+					-284.0,
+					16.0,
+					0.0
+				],
+				[
+					-280.0,
+					30.0,
+					0.0
+				]
+			],
+			"skirt": 0.0,
+			"surface_material": 2
+		},
+		{
+			"hole": [],
+			"points": [
+				[
+					-38.0,
+					-86.0,
+					0.0
+				],
+				[
+					14.0,
+					-158.0,
+					7.0
+				],
+				[
+					64.0,
+					-200.0,
+					8.0
+				],
+				[
+					166.0,
+					-194.0,
+					13.0
+				],
+				[
+					252.0,
+					-162.0,
+					8.0
+				],
+				[
+					320.0,
+					-130.0,
+					3.0
+				],
+				[
+					362.0,
+					-110.0,
+					0.0
+				],
+				[
+					308.0,
+					-44.0,
+					0.0
+				],
+				[
+					268.0,
+					-68.0,
+					0.0
+				],
+				[
+					230.0,
+					-88.0,
+					0.0
+				],
+				[
+					174.0,
+					-102.0,
+					0.0
+				],
+				[
+					124.0,
+					-90.0,
+					0.0
+				],
+				[
+					70.0,
+					-36.0,
+					0.0
+				]
+			],
+			"skirt": 30.0,
+			"surface_material": 0
+		},
+		{
+			"hole": [],
+			"points": [
+				[
+					274.0,
+					42.0,
+					0.0
+				],
+				[
+					286.0,
+					42.0,
+					0.0
+				],
+				[
+					280.0,
+					50.0,
+					0.0
+				],
+				[
+					272.0,
+					54.0,
+					0.0
+				]
+			],
+			"skirt": 0.0,
+			"surface_material": 3
+		},
+		{
+			"hole": [],
+			"points": [
+				[
+					-310.0,
+					36.0,
+					0.0
+				],
+				[
+					-250.0,
+					44.0,
+					0.0
+				],
+				[
+					-254.0,
+					104.0,
+					1.0
+				],
+				[
+					-214.0,
+					144.0,
+					2.0
+				],
+				[
+					-162.0,
+					128.0,
+					0.0
+				],
+				[
+					-150.0,
+					174.0,
+					0.0
+				],
+				[
+					-192.0,
+					216.0,
+					4.0
+				],
+				[
+					-242.0,
+					230.0,
+					7.0
+				],
+				[
+					-332.0,
+					258.0,
+					10.0
+				],
+				[
+					-404.0,
+					180.0,
+					8.0
+				],
+				[
+					-384.0,
+					108.0,
+					4.0
+				]
+			],
+			"skirt": 30.0,
+			"surface_material": 0
+		}
+	],
+	"light_color": "cfcfcfff",
+	"light_intensity": 1.3,
+	"light_shade": 0.36,
+	"main_curve": {
+		"points": [
+			{
+				"height_mode": 0,
+				"in": [
+					-88.7358856201172,
+					0.0,
+					0.0
+				],
+				"out": [
+					107.736358642578,
+					0.0,
+					0.0
+				],
+				"override_height": 0.0,
+				"pos": [
+					-112.839828491211,
+					0.0,
+					139.872100830078
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-30.3249950408936,
+					0.0,
+					-0.173779800534248
+				],
+				"out": [
+					61.2473297119141,
+					0.0,
+					0.350982666015625
+				],
+				"override_height": 0.0,
+				"pos": [
+					153.963104248047,
+					0.0,
+					145.795379638672
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-15.4508972167969,
+					0.0,
+					13.5688323974609
+				],
+				"out": [
+					31.8232536315918,
+					0.0,
+					-27.9468822479248
+				],
+				"override_height": 0.0,
+				"pos": [
+					258.974792480469,
+					0.0,
+					130.661804199219
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-7.59211826324463,
+					0.0,
+					5.26895141601562
+				],
+				"out": [
+					3.87905883789062,
+					0.0,
+					-2.69207763671875
+				],
+				"override_height": 0.0478515625,
+				"pos": [
+					274.747131347656,
+					0.0478515625,
+					42.6406745910645
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-10.0562744140625,
+					0.0,
+					-7.28910827636719
+				],
+				"out": [
+					13.0903444290161,
+					0.0,
+					9.4882984161377
+				],
+				"override_height": 0.0,
+				"pos": [
+					302.509796142578,
+					0.0,
+					51.7932891845703
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-11.7372436523438,
+					0.0,
+					42.4130935668945
+				],
+				"out": [
+					4.26738882064819,
+					0.0,
+					-15.4204158782959
+				],
+				"override_height": 0.0,
+				"pos": [
+					375.229461669922,
+					0.0,
+					17.2392425537109
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					8.86123657226562,
+					0.0,
+					6.14829254150391
+				],
+				"out": [
+					-91.8431549072266,
+					0.0,
+					-63.7245826721191
+				],
+				"override_height": 0.0,
+				"pos": [
+					388.946838378906,
+					0.0,
+					-54.727481842041
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					44.1800003051758,
+					0.0,
+					0.0
+				],
+				"out": [
+					-44.1800003051758,
+					0.0,
+					0.0
+				],
+				"override_height": 4.2587890625,
+				"pos": [
+					160.283508300781,
+					4.2587890625,
+					-134.529479980469
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					55.6746978759766,
+					0.0,
+					-153.305557250977
+				],
+				"out": [
+					-6.27121734619141,
+					0.0,
+					17.2683906555176
+				],
+				"override_height": 0.0,
+				"pos": [
+					-4.18035125732422,
+					0.0,
+					28.9111747741699
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					54.7482681274414,
+					0.0,
+					28.8803787231445
+				],
+				"out": [
+					-7.52561950683594,
+					0.0,
+					-3.96985626220703
+				],
+				"override_height": 0.0,
+				"pos": [
+					-245.795562744141,
+					0.0,
+					-83.8663940429688
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-157.622695922852,
+					0.0,
+					-76.6093368530273
+				],
+				"out": [
+					33.5634765625,
+					0.0,
+					16.3128509521484
+				],
+				"override_height": 0.0,
+				"pos": [
+					-286.918609619141,
+					0.0,
+					12.6746788024902
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-71.2974700927734,
+					0.0,
+					-34.792106628418
+				],
+				"out": [
+					76.8748092651367,
+					0.0,
+					37.5137634277344
+				],
+				"override_height": 4.486328125,
+				"pos": [
+					-270.094299316406,
+					4.486328125,
+					167.220062255859
+				]
+			}
+		]
+	},
+	"main_racing_line": {
+		"points": [
+			{
+				"height_mode": 0,
+				"in": [
+					-28.3882122039795,
+					0.0,
+					1.31915378570557
+				],
+				"out": [
+					88.7048187255859,
+					0.0,
+					-4.12196779251099
+				],
+				"override_height": 0.150000020861626,
+				"pos": [
+					-112.839828491211,
+					0.150000020861626,
+					138.542846679688
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-61.5834999084473,
+					0.0,
+					3.38892507553101
+				],
+				"out": [
+					54.7732276916504,
+					0.0,
+					-3.01415729522705
+				],
+				"override_height": 0.195845857262611,
+				"pos": [
+					204.627807617188,
+					0.195845857262611,
+					147.550384521484
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					8.51861572265625,
+					0.0,
+					52.2596435546875
+				],
+				"out": [
+					-3.58159613609314,
+					0.0,
+					-21.9722232818604
+				],
+				"override_height": 0.150000020861626,
+				"pos": [
+					272.316131591797,
+					0.150000020861626,
+					64.6902618408203
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-16.3216686248779,
+					0.0,
+					-11.4450569152832
+				],
+				"out": [
+					24.963264465332,
+					0.0,
+					17.5047054290771
+				],
+				"override_height": 0.150000005960464,
+				"pos": [
+					299.755096435547,
+					0.150000005960464,
+					47.3429298400879
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-21.9888191223145,
+					0.0,
+					74.6768646240234
+				],
+				"out": [
+					8.9031457901001,
+					0.0,
+					-30.2362308502197
+				],
+				"override_height": 2.0434741973877,
+				"pos": [
+					387.266845703125,
+					2.0434741973877,
+					-14.2010822296143
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					24.217357635498,
+					0.0,
+					14.678409576416
+				],
+				"out": [
+					-58.054931640625,
+					0.0,
+					-35.1877365112305
+				],
+				"override_height": 3.05268573760986,
+				"pos": [
+					365.950164794922,
+					3.05268573760986,
+					-72.4757919311523
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					50.7502899169922,
+					0.0,
+					6.30316162109375
+				],
+				"out": [
+					-80.521369934082,
+					0.0,
+					-10.0007162094116
+				],
+				"override_height": 2.70301198959351,
+				"pos": [
+					193.109939575195,
+					2.70301198959351,
+					-134.695098876953
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					49.8943748474121,
+					0.0,
+					-126.546531677246
+				],
+				"out": [
+					-7.59639263153076,
+					0.0,
+					19.2666435241699
+				],
+				"override_height": 0.151185572147369,
+				"pos": [
+					6.12843704223633,
+					0.151185572147369,
+					8.7074556350708
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					22.159610748291,
+					0.0,
+					8.45157623291016
+				],
+				"out": [
+					-51.7812004089355,
+					0.0,
+					-19.7491188049316
+				],
+				"override_height": 0.150000020861626,
+				"pos": [
+					-32.7706489562988,
+					0.150000020861626,
+					26.8047790527344
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					57.671443939209,
+					0.0,
+					31.0994663238525
+				],
+				"out": [
+					-48.3014869689941,
+					0.0,
+					-26.0466957092285
+				],
+				"override_height": 0.20992149412632,
+				"pos": [
+					-202.522506713867,
+					0.20992149412632,
+					-63.1824722290039
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					47.5411376953125,
+					0.0,
+					-16.6710739135742
+				],
+				"out": [
+					-38.4985885620117,
+					0.0,
+					13.5001573562622
+				],
+				"override_height": 0.177643090486526,
+				"pos": [
+					-318.964416503906,
+					0.177643090486526,
+					-72.4549865722656
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-41.0242195129395,
+					0.0,
+					-16.8013782501221
+				],
+				"out": [
+					30.6289310455322,
+					0.0,
+					12.5440111160278
+				],
+				"override_height": 3.07086110115051,
+				"pos": [
+					-313.539764404297,
+					3.07086110115051,
+					-1.96674585342407
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					9.07330322265625,
+					0.0,
+					-30.650857925415
+				],
+				"out": [
+					-5.36003494262695,
+					0.0,
+					18.1069316864014
+				],
+				"override_height": 4.65298652648926,
+				"pos": [
+					-281.786529541016,
+					4.65298652648926,
+					55.4872894287109
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					3.6211531162262,
+					0.0,
+					-14.4900979995728
+				],
+				"out": [
+					-15.1099243164062,
+					0.0,
+					60.4625854492188
+				],
+				"override_height": 3.51164793968201,
+				"pos": [
+					-298.436828613281,
+					3.51164793968201,
+					98.7386474609375
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-54.5127220153809,
+					0.0,
+					29.2384357452393
+				],
+				"out": [
+					34.200080871582,
+					0.0,
+					-18.3435497283936
+				],
+				"override_height": 0.150000020861626,
+				"pos": [
+					-191.712387084961,
+					0.150000020861626,
+					166.208786010742
+				]
+			}
+		]
+	},
+	"pavement_color": "ffffffff",
+	"pavement_shade": 0.65,
+	"pit_curve": {
+		"points": [
+			{
+				"height_mode": 0,
+				"in": [
+					-13.7827930450439,
+					0.0,
+					5.91941690444946
+				],
+				"out": [
+					20.8723392486572,
+					0.0,
+					-8.96422672271729
+				],
+				"override_height": 0.3271484375,
+				"pos": [
+					-164.343734741211,
+					0.3271484375,
+					149.552337646484
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-42.429615020752,
+					0.0,
+					-0.441967070102692
+				],
+				"out": [
+					20.462043762207,
+					0.0,
+					0.213142395019531
+				],
+				"override_height": 0.0,
+				"pos": [
+					-86.9021377563477,
+					0.0,
+					125.478164672852
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-14.4797840118408,
+					0.0,
+					-0.355239868164062
+				],
+				"out": [
+					29.9909801483154,
+					0.0,
+					0.735783874988556
+				],
+				"override_height": 0.0,
+				"pos": [
+					6.4133243560791,
+					0.0,
+					127.353858947754
+				]
+			},
+			{
+				"height_mode": 0,
+				"in": [
+					-17.3697547912598,
+					0.0,
+					-0.546288430690765
+				],
+				"out": [
+					21.1920986175537,
+					0.0,
+					0.666503250598907
+				],
+				"override_height": 0.0,
+				"pos": [
+					80.0248565673828,
+					0.0,
+					143.699676513672
+				]
+			}
+		]
+	},
+	"pit_end_progress": 193.0,
+	"pit_garage_side": 0,
+	"pit_speed_limit_distance_from_end": 45.2774963378906,
+	"pit_speed_limit_distance_from_start": 64.5237426757813,
+	"pit_start_progress": 1909.0,
+	"reference_image_path": "",
+	"reference_image_position_x": -84.200080871582,
+	"reference_image_position_z": -40.1279029846191,
+	"reference_image_scale": 2.0,
+	"road_width": 9.0,
+	"rock_color": "9e9994ff",
+	"rock_shade": 0.5,
+	"scenery": [
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"layer_count": 1,
+				"mesh_scale": 3.0,
+				"spacing": 5.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 40.0,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 427.156341552734,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 145.993707073238,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 316.657501220703,
+			"side": 0,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 34.4118617757441,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 452.625183105469,
+			"side": 1,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 103.172058105469,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 480.27197265625,
+			"side": 0,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 75.448486328125,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 546.21533203125,
+			"side": 1,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 30.9635270129888,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 647.404154120759,
+			"side": 0,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 47.5804361063987,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 672.386603406445,
+			"side": 1,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 37.6987321236934,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1143.24673443895,
+			"side": 1,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 91.6592342301649,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1163.92912139025,
+			"side": 0,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 34.9749088381966,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1411.36192157558,
+			"side": 0,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 58.1448166724645,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1433.89464505065,
+			"side": 1,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 97.0347075169213,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1500.26395314115,
+			"side": 0,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 36.9305100827123,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1623.39715911852,
+			"side": 1,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 245.991448686425,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1637.11191428092,
+			"side": 0,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"interval": 1.0,
+				"mesh_scale": 1.0,
+				"shoulder_width": 0.2,
+				"taper_exponent": 0.5,
+				"taper_length": 1.0,
+				"thickness": 0.06,
+				"width": 0.75
+			},
+			"is_pit_lane": false,
+			"length": 152.317428455144,
+			"offset": 2.5,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1766.05179794035,
+			"side": 1,
+			"type_id": "curbs"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"count": 3,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 10.0,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1158.99081857116,
+			"side": 0,
+			"type_id": "brake_marker"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"disable_fence": false,
+				"flags": true,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 161.633013184985,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1963.23495251326,
+			"side": 0,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 12.0,
+				"type": 2
+			},
+			"is_pit_lane": false,
+			"length": 159.719039916992,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 0.0,
+			"side": 1,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 647.004350082874,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1661.28889332533,
+			"side": 1,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 973.629285733402,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 184.550506591797,
+			"side": 0,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 626.082912281454,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 478.112121582031,
+			"side": 1,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"layer_count": 1,
+				"mesh_scale": 3.0,
+				"spacing": 5.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 75.2229309082031,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 472.35986328125,
+			"side": 0,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 2
+			},
+			"is_pit_lane": false,
+			"length": 47.6292419433594,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 422.840484619141,
+			"side": 0,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-1.27511596679688,
+							0.0,
+							18.9939880371094
+						],
+						"out": [
+							1.14425730705261,
+							0.0,
+							-17.0447311401367
+						],
+						"override_height": 0.0,
+						"pos": [
+							303.318939208984,
+							0.0,
+							147.747833251953
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-1.27142333984375,
+							0.0,
+							15.2157592773438
+						],
+						"out": [
+							1.42249965667725,
+							0.0,
+							-17.0237655639648
+						],
+						"override_height": 0.0,
+						"pos": [
+							307.302795410156,
+							0.0,
+							92.8291320800781
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 47.6292419433594,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 368.669067382813,
+			"side": 1,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-14.4277791976929,
+							0.0,
+							1.03747141361237
+						],
+						"out": [
+							17.2104034423828,
+							0.0,
+							-1.23756408691406
+						],
+						"override_height": 0.0,
+						"pos": [
+							223.409194946289,
+							0.0,
+							149.2783203125
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-7.99985837936401,
+							0.0,
+							-0.046440165489912
+						],
+						"out": [
+							7.17318725585938,
+							0.0,
+							0.0416412353515625
+						],
+						"override_height": 0.0498046875,
+						"pos": [
+							297.530303955078,
+							0.0498046875,
+							147.911605834961
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-0.495495080947876,
+							0.0,
+							7.42702960968018
+						],
+						"out": [
+							0.321533203125,
+							0.0,
+							-4.81949615478516
+						],
+						"override_height": 0.0,
+						"pos": [
+							304.56591796875,
+							0.0,
+							94.7724533081055
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-0.608734130859375,
+							0.0,
+							17.591423034668
+						],
+						"out": [
+							0.331328123807907,
+							0.0,
+							-9.57484245300293
+						],
+						"override_height": 0.0,
+						"pos": [
+							282.023193359375,
+							0.0,
+							80.0106658935547
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.90869140625,
+			"offset": 5.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 338.941253662109,
+			"side": 1,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.4,
+				"layer_count": 5,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 179.14143371582,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 159.881240844727,
+			"side": 1,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-60.2344818115234,
+							0.0,
+							-0.113265991210938
+						],
+						"out": [
+							60.2344818115234,
+							0.0,
+							0.113265991210938
+						],
+						"override_height": 0.0,
+						"pos": [
+							238.171340942383,
+							0.0,
+							155.556121826172
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-7.99982261657715,
+							0.0,
+							-0.0532975420355797
+						],
+						"out": [
+							7.99982261657715,
+							0.0,
+							0.0532975420355797
+						],
+						"override_height": 0.0,
+						"pos": [
+							329.270416259766,
+							0.0,
+							155.035278320312
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							4.84926748275757,
+							0.0,
+							6.36275053024292
+						],
+						"out": [
+							-8.04296875,
+							0.0,
+							-10.55322265625
+						],
+						"override_height": 0.0,
+						"pos": [
+							331.786254882812,
+							0.0,
+							84.8391265869141
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							40.195426940918,
+							0.0,
+							-3.792231798172
+						],
+						"out": [
+							-25.7763061523438,
+							0.0,
+							2.43186187744141
+						],
+						"override_height": 0.0,
+						"pos": [
+							292.091583251953,
+							0.0,
+							85.9147567749023
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 0.4,
+				"layer_count": 3.0,
+				"mesh_scale": 1.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 179.14143371582,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 159.881240844727,
+			"side": 1,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.4,
+				"layer_count": 3,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 241.904556274414,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 171.619247436523,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.2,
+				"layer_count": 5,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 273.493238955737,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 550.573303222656,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 49.5849651627243,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 637.422119140625,
+			"side": 1,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							6.51829290390015,
+							0.0,
+							-15.4612846374512
+						],
+						"out": [
+							-6.51829290390015,
+							0.0,
+							15.4612846374512
+						],
+						"override_height": 0.0,
+						"pos": [
+							9.24684143066406,
+							0.0,
+							-25.756519317627
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							31.9075317382812,
+							0.0,
+							18.0489330291748
+						],
+						"out": [
+							-14.6045026779175,
+							0.0,
+							-8.26123714447021
+						],
+						"override_height": 0.0,
+						"pos": [
+							-67.6128387451172,
+							0.0,
+							0.295143127441406
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 2.0
+			},
+			"is_pit_lane": false,
+			"length": 49.805786132815,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 1103.14282226563,
+			"side": 1,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.8,
+				"layer_count": 2,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 93.9859619140625,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 539.466979980469,
+			"side": 1,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							2.65076756477356,
+							0.0,
+							14.1737585067749
+						],
+						"out": [
+							-17.45654296875,
+							0.0,
+							-93.3408203125
+						],
+						"override_height": 0.0,
+						"pos": [
+							217.42805480957,
+							0.0,
+							292.677154541016
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							1.01880896091461,
+							0.0,
+							12.164267539978
+						],
+						"out": [
+							-1.01880896091461,
+							0.0,
+							-12.164267539978
+						],
+						"override_height": 0.0,
+						"pos": [
+							379.804931640625,
+							0.0,
+							205.275390625
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"layer_count": 1.0,
+				"mesh_scale": 3.0,
+				"spacing": 10.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.0,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 426.609649658203,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-13.8315582275391,
+							0.0,
+							-6.9776496887207
+						],
+						"out": [
+							40.2753868103027,
+							0.0,
+							20.317850112915
+						],
+						"override_height": 0.0,
+						"pos": [
+							-65.7205505371094,
+							0.0,
+							3.15960788726807
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-9.03436183929443,
+							0.0,
+							14.8549175262451
+						],
+						"out": [
+							5.6890230178833,
+							0.0,
+							-9.35428142547607
+						],
+						"override_height": 0.0,
+						"pos": [
+							12.4702243804932,
+							0.0,
+							-27.2192420959473
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.90869140625,
+			"offset": 5.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 338.941253662109,
+			"side": 0,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-53.2492141723633,
+							0.0,
+							-22.8057899475098
+						],
+						"out": [
+							16.9735488891602,
+							0.0,
+							7.26950073242188
+						],
+						"override_height": 0.0,
+						"pos": [
+							-87.7934722900391,
+							0.0,
+							30.9973182678223
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-30.8714904785156,
+							0.0,
+							-12.0528259277344
+						],
+						"out": [
+							15.6301422119141,
+							0.0,
+							6.10230922698975
+						],
+						"override_height": 0.0,
+						"pos": [
+							-11.5759239196777,
+							0.0,
+							61.9989128112793
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 49.805786132815,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 1103.14282226563,
+			"side": 1,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-13.1286935806274,
+							0.0,
+							-6.07242679595947
+						],
+						"out": [
+							22.9216842651367,
+							0.0,
+							10.6019878387451
+						],
+						"override_height": 0.0,
+						"pos": [
+							-103.202377319336,
+							0.0,
+							-2.60828495025635
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-7.58263778686523,
+							0.0,
+							-2.55021548271179
+						],
+						"out": [
+							7.58263778686523,
+							0.0,
+							2.55021548271179
+						],
+						"override_height": 0.048828125,
+						"pos": [
+							-81.2696228027344,
+							0.048828125,
+							30.4323902130127
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-4.17390537261963,
+							0.0,
+							8.73785495758057
+						],
+						"out": [
+							1.90101623535156,
+							0.0,
+							-3.97967910766602
+						],
+						"override_height": 0.0,
+						"pos": [
+							-10.493595123291,
+							0.0,
+							56.2948532104492
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-4.42689323425293,
+							0.0,
+							10.4413757324219
+						],
+						"out": [
+							4.13152074813843,
+							0.0,
+							-9.74470329284668
+						],
+						"override_height": 0.0,
+						"pos": [
+							3.17381000518799,
+							0.0,
+							27.5095272064209
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.90869140625,
+			"offset": 5.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 338.941253662109,
+			"side": 1,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 194.739220719934,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1230.28791316837,
+			"side": 1,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 661.862481556869,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1266.19449497133,
+			"side": 0,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 31.2001037597656,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 428.438659667969,
+			"side": 1,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"layer_count": 1,
+				"mesh_scale": 3.0,
+				"spacing": 5.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 65.4583691232278,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 886.074799703359,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.8,
+				"layer_count": 3,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 132.072143554688,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 692.146606445313,
+			"side": 1,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 2
+			},
+			"is_pit_lane": false,
+			"length": 48.4766614532471,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 831.987754642964,
+			"side": 1,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"layer_count": 1,
+				"mesh_scale": 3.0,
+				"spacing": 5.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 53.4105933380127,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 832.562900233269,
+			"side": 0,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.8,
+				"layer_count": 3,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 275.034691339881,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 880.051018767357,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.2,
+				"layer_count": 5,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 147.114673438929,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 955.246029991396,
+			"side": 1,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-50.3399505615234,
+							0.0,
+							-12.2995462417603
+						],
+						"out": [
+							71.4543762207031,
+							0.0,
+							17.4584274291992
+						],
+						"override_height": 0.0,
+						"pos": [
+							-312.223449707031,
+							0.0,
+							-22.7579040527344
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							18.8027362823486,
+							0.0,
+							-68.8788070678711
+						],
+						"out": [
+							-25.0039367675781,
+							0.0,
+							91.5952453613281
+						],
+						"override_height": 0.7841796875,
+						"pos": [
+							-251.712738037109,
+							0.7841796875,
+							90.965576171875
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-7.61256217956543,
+							0.0,
+							-2.4594509601593
+						],
+						"out": [
+							7.61256217956543,
+							0.0,
+							2.4594509601593
+						],
+						"override_height": 0.01171875,
+						"pos": [
+							-158.809524536133,
+							0.01171875,
+							116.193504333496
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-87.1234130859375,
+							0.0,
+							-22.7858581542969
+						],
+						"out": [
+							6.58102893829346,
+							0.0,
+							1.72117221355438
+						],
+						"override_height": 0.0,
+						"pos": [
+							-5.98524475097656,
+							0.0,
+							99.0999298095703
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							1.07879829406738,
+							0.0,
+							15.8835716247559
+						],
+						"out": [
+							-1.47657251358032,
+							0.0,
+							-21.7401599884033
+						],
+						"override_height": 0.0,
+						"pos": [
+							14.9127407073975,
+							0.0,
+							26.9929618835449
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 0.5,
+				"layer_count": 3.0,
+				"mesh_scale": 1.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 275.052368164063,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 878.978759765625,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-18.7869930267334,
+							0.0,
+							48.2953109741211
+						],
+						"out": [
+							15.3002815246582,
+							0.0,
+							-39.3320999145508
+						],
+						"override_height": 0.0,
+						"pos": [
+							319.491790771484,
+							0.0,
+							23.638671875
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-4.87972831726074,
+							0.0,
+							9.63241481781006
+						],
+						"out": [
+							9.8473072052002,
+							0.0,
+							-19.4382438659668
+						],
+						"override_height": 1.552734375,
+						"pos": [
+							193.692733764648,
+							1.552734375,
+							-103.830902099609
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 2.0,
+				"layer_count": 3.0,
+				"mesh_scale": 1.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 275.052368164063,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 878.978759765625,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.8,
+				"layer_count": 3,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 191.254856643528,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1230.58881722331,
+			"side": 1,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.2,
+				"layer_count": 5,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 234.703384388834,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1257.73378095597,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 48.5120749944447,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1653.30690127015,
+			"side": 1,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 69.5898704391718,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1635.79163626671,
+			"side": 0,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"layer_count": 1,
+				"mesh_scale": 3.0,
+				"spacing": 5.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 85.8001836897383,
+			"offset": 8.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1498.28272499234,
+			"side": 0,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							35.6140365600586,
+							0.0,
+							20.4449691772461
+						],
+						"out": [
+							-20.2193450927734,
+							0.0,
+							-11.6073303222656
+						],
+						"override_height": 0.0,
+						"pos": [
+							-240.067489624023,
+							0.0,
+							-87.6232223510742
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							7.98513793945312,
+							0.0,
+							-2.24726867675781
+						],
+						"out": [
+							-7.70083999633789,
+							0.0,
+							2.16725826263428
+						],
+						"override_height": 0.0,
+						"pos": [
+							-282.608123779297,
+							0.0,
+							-105.523597717285
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							3.29705810546875,
+							0.0,
+							-5.76251983642578
+						],
+						"out": [
+							-3.9729151725769,
+							0.0,
+							6.94376659393311
+						],
+						"override_height": 0.0,
+						"pos": [
+							-354.039611816406,
+							0.0,
+							-81.6769943237305
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-4.28787183761597,
+							-0.00084892672020942,
+							-6.75382471084595
+						],
+						"out": [
+							4.28787183761597,
+							0.00084892672020942,
+							6.75382471084595
+						],
+						"override_height": 0.0,
+						"pos": [
+							-381.090942382812,
+							0.0,
+							-42.4064025878906
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-8.39096069335938,
+							0.0,
+							-5.53706932067871
+						],
+						"out": [
+							6.67722702026367,
+							0.0,
+							4.40620231628418
+						],
+						"override_height": 0.0498046875,
+						"pos": [
+							-348.120269775391,
+							0.0498046875,
+							5.36352157592773
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-7.27249956130981,
+							0.000646629428956658,
+							-3.33327794075012
+						],
+						"out": [
+							7.27249956130981,
+							-0.000646629428956658,
+							3.33327794075012
+						],
+						"override_height": 0.0498046875,
+						"pos": [
+							-289.444000244141,
+							0.0498046875,
+							25.8524894714355
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							0.8968505859375,
+							0.0,
+							-5.84542655944824
+						],
+						"out": [
+							-6.22768259048462,
+							0.0,
+							40.5903282165527
+						],
+						"override_height": 0.0498046875,
+						"pos": [
+							-284.736480712891,
+							0.0498046875,
+							39.0121955871582
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"disable_fence": false,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 224.863647460938,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 1424.67333984375,
+			"side": 1,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							51.5236663818359,
+							0.0,
+							5.54074335098267
+						],
+						"out": [
+							-31.9188842773438,
+							0.0,
+							-3.43248748779297
+						],
+						"override_height": 0.0478515625,
+						"pos": [
+							-310.299407958984,
+							0.0478515625,
+							34.8139038085938
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							5.85394525527954,
+							0.00295707234181464,
+							5.45264339447021
+						],
+						"out": [
+							-5.85394525527954,
+							-0.00295707234181464,
+							-5.45264339447021
+						],
+						"override_height": 0.0,
+						"pos": [
+							-387.481048583984,
+							0.0,
+							13.1152496337891
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-22.0644836425781,
+							0.0,
+							16.2583160400391
+						],
+						"out": [
+							6.44040679931641,
+							0.0,
+							-4.74564361572266
+						],
+						"override_height": 0.0,
+						"pos": [
+							-404.042816162109,
+							0.0,
+							-72.4720764160156
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-80.5558166503906,
+							0.0,
+							-79.5231323242188
+						],
+						"out": [
+							15.5071029663086,
+							0.0,
+							15.308310508728
+						],
+						"override_height": 0.0,
+						"pos": [
+							-242.382751464844,
+							0.0,
+							-97.6005859375
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 2.0,
+				"layer_count": 3.0,
+				"mesh_scale": 1.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 275.052368164063,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 878.978759765625,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"layer_count": 1,
+				"mesh_scale": 3.0,
+				"spacing": 5.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 55.6292595233022,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1703.71608720168,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.2,
+				"layer_count": 5,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 230.398765034784,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1704.92178598077,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"layer_count": 1,
+				"mesh_scale": 3.0,
+				"spacing": 5.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 63.1856881559904,
+			"offset": 12.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1906.67824177086,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": null,
+			"extra_params": {
+				"density": 0.2,
+				"layer_count": 5,
+				"mesh_scale": 1.0,
+				"type": 1
+			},
+			"is_pit_lane": false,
+			"length": 139.716676192135,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 0,
+			"progress": 1760.12013361886,
+			"side": 1,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							18.8027362823486,
+							0.0,
+							-68.8788070678711
+						],
+						"out": [
+							-25.0039367675781,
+							0.0,
+							91.5952453613281
+						],
+						"override_height": 0.4384765625,
+						"pos": [
+							-354.1669921875,
+							0.4384765625,
+							51.7505645751953
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-87.1234130859375,
+							0.0,
+							-22.7858581542969
+						],
+						"out": [
+							6.58102893829346,
+							0.0,
+							1.72117221355438
+						],
+						"override_height": 4.03515625,
+						"pos": [
+							-267.614715576172,
+							4.03515625,
+							253.518768310547
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-5.19600772857666,
+							0.0,
+							-6.0828800201416
+						],
+						"out": [
+							9.65177917480469,
+							0.0,
+							11.2991790771484
+						],
+						"override_height": 0.0,
+						"pos": [
+							-138.265243530273,
+							0.0,
+							184.254745483398
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							1.07879829406738,
+							0.0,
+							15.8835716247559
+						],
+						"out": [
+							-1.47657251358032,
+							0.0,
+							-21.7401599884033
+						],
+						"override_height": 0.0,
+						"pos": [
+							54.6128082275391,
+							0.0,
+							185.829498291016
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 0.5,
+				"layer_count": 3.0,
+				"mesh_scale": 1.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 275.052368164063,
+			"offset": 10.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 878.978759765625,
+			"side": 0,
+			"type_id": "trees"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							7.65796947479248,
+							0.0,
+							-12.2179164886475
+						],
+						"out": [
+							-36.5559310913086,
+							0.0,
+							58.3232040405273
+						],
+						"override_height": 0.072265625,
+						"pos": [
+							73.0978851318359,
+							0.072265625,
+							-39.6748428344727
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							5.64993238449097,
+							0.0,
+							-10.8206167221069
+						],
+						"out": [
+							-7.94855117797852,
+							0.0,
+							15.2228775024414
+						],
+						"override_height": 0.0,
+						"pos": [
+							16.415210723877,
+							0.0,
+							73.1754608154297
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"layer_count": 1.0,
+				"mesh_scale": 3.0,
+				"spacing": 10.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.0,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 426.609649658203,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							7.65796947479248,
+							0.0,
+							-12.2179164886475
+						],
+						"out": [
+							-36.5559310913086,
+							0.0,
+							58.3232040405273
+						],
+						"override_height": 2.79296875,
+						"pos": [
+							3.70421600341797,
+							2.79296875,
+							-104.603439331055
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							5.64993238449097,
+							0.0,
+							-10.8206167221069
+						],
+						"out": [
+							-7.94855117797852,
+							0.0,
+							15.2228775024414
+						],
+						"override_height": 0.0,
+						"pos": [
+							-52.634708404541,
+							0.0,
+							-16.5022277832031
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"layer_count": 1.0,
+				"mesh_scale": 3.0,
+				"spacing": 10.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.0,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 426.609649658203,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							7.65796947479248,
+							0.0,
+							-12.2179164886475
+						],
+						"out": [
+							-36.5559310913086,
+							0.0,
+							58.3232040405273
+						],
+						"override_height": 0.0,
+						"pos": [
+							-438.0859375,
+							0.0,
+							-82.5720672607422
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-6.88418579101562,
+							0.0,
+							-12.7327194213867
+						],
+						"out": [
+							8.1676025390625,
+							0.0,
+							15.1064767837524
+						],
+						"override_height": 0.0,
+						"pos": [
+							-392.893218994141,
+							0.0,
+							60.2575378417969
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"layer_count": 1.0,
+				"mesh_scale": 3.0,
+				"spacing": 10.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.0,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 426.609649658203,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							40.4014778137207,
+							0.0,
+							-41.5127296447754
+						],
+						"out": [
+							-14.7440490722656,
+							0.0,
+							15.1495895385742
+						],
+						"override_height": 0.0,
+						"pos": [
+							-351.609985351562,
+							0.0,
+							-87.6989517211914
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							5.01364755630493,
+							0.0,
+							-6.23404693603516
+						],
+						"out": [
+							-5.01364755630493,
+							0.0,
+							6.23404693603516
+						],
+						"override_height": 0.0,
+						"pos": [
+							-356.663269042969,
+							0.0,
+							-82.5558471679688
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-1.25100708007812,
+							0.0,
+							-2.21163177490234
+						],
+						"out": [
+							3.93873119354248,
+							0.0,
+							6.96320867538452
+						],
+						"override_height": 0.0,
+						"pos": [
+							-386.398315429688,
+							0.0,
+							-44.4426040649414
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-16.156982421875,
+							0.0,
+							-26.7716407775879
+						],
+						"out": [
+							8.66985130310059,
+							0.0,
+							14.3656873703003
+						],
+						"override_height": 0.0,
+						"pos": [
+							-355.816467285156,
+							0.0,
+							10.7959022521973
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"density": 0.5,
+				"mesh_scale": 10.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 49.805786132815,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 1103.14282226563,
+			"side": 1,
+			"type_id": "grandstand"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							13.7894592285156,
+							0.0,
+							-4.21578168869019
+						],
+						"out": [
+							-33.3995971679688,
+							0.0,
+							10.2110900878906
+						],
+						"override_height": 0.0,
+						"pos": [
+							-282.063598632812,
+							0.0,
+							-111.30712890625
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							8.67788696289062,
+							0.0,
+							-2.58203887939453
+						],
+						"out": [
+							-16.4599361419678,
+							0.0,
+							4.89752769470215
+						],
+						"override_height": 0.0,
+						"pos": [
+							-360.521759033203,
+							0.0,
+							-91.6042327880859
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"layer_count": 1.0,
+				"mesh_scale": 3.0,
+				"spacing": 15.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.0,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 426.609649658203,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-38.5652770996094,
+							0.0,
+							-32.6966400146484
+						],
+						"out": [
+							52.5025901794434,
+							0.0,
+							44.513053894043
+						],
+						"override_height": 0.0,
+						"pos": [
+							-330.222259521484,
+							0.0,
+							290.351715087891
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-18.4442291259766,
+							0.0,
+							7.54531860351562
+						],
+						"out": [
+							18.3132362365723,
+							0.0,
+							-7.4917311668396
+						],
+						"override_height": 0.0,
+						"pos": [
+							-121.466651916504,
+							0.0,
+							224.119995117188
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"layer_count": 1.0,
+				"mesh_scale": 3.0,
+				"spacing": 10.0,
+				"type": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 40.0,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 426.609649658203,
+			"side": 1,
+			"type_id": "buildings"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-5.80472135543823,
+							0.0,
+							4.12352514266968
+						],
+						"out": [
+							4.71705627441406,
+							0.0,
+							-3.35087585449219
+						],
+						"override_height": 0.046875,
+						"pos": [
+							-156.490020751953,
+							0.046875,
+							139.547317504883
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-28.2916030883789,
+							0.0,
+							0.937835693359375
+						],
+						"out": [
+							54.0181579589844,
+							0.0,
+							-1.79064285755157
+						],
+						"override_height": 0.0,
+						"pos": [
+							-101.120956420898,
+							0.0,
+							120.499145507812
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"disable_fence": true,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 161.633013184985,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 1963.23495251326,
+			"side": 0,
+			"type_id": "barrier_and_fence"
+		},
+		{
+			"custom_curve": {
+				"points": [
+					{
+						"height_mode": 0,
+						"in": [
+							-7.04960536956787,
+							0.0,
+							-1.00067162513733
+						],
+						"out": [
+							8.1231689453125,
+							0.0,
+							1.15306091308594
+						],
+						"override_height": 0.0,
+						"pos": [
+							26.9014358520508,
+							0.0,
+							125.652763366699
+						]
+					},
+					{
+						"height_mode": 0,
+						"in": [
+							-24.3287200927734,
+							0.0,
+							-7.28343200683594
+						],
+						"out": [
+							51.7773056030273,
+							0.0,
+							15.5008764266968
+						],
+						"override_height": 0.0,
+						"pos": [
+							71.4640274047852,
+							0.0,
+							137.276779174805
+						]
+					}
+				]
+			},
+			"extra_params": {
+				"disable_fence": true,
+				"flags": false,
+				"mesh_scale": 1.0
+			},
+			"is_pit_lane": false,
+			"length": 161.633013184985,
+			"offset": 6.0,
+			"offset_curve": {
+				"max_value": 1.0,
+				"min_value": 0.0,
+				"points": [
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							0.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					},
+					{
+						"left_mode": 1,
+						"left_tangent": 0.0,
+						"pos": [
+							1.0,
+							1.0
+						],
+						"right_mode": 1,
+						"right_tangent": 0.0
+					}
+				]
+			},
+			"placement_mode": 1,
+			"progress": 1963.23495251326,
+			"side": 0,
+			"type_id": "barrier_and_fence"
+		}
+	],
+	"sector_1_progress": 773.647705078125,
+	"sector_2_progress": 1375.38842773438,
+	"start_line_progress": 137.249557495117,
+	"sun_rotation": 114.0,
+	"time_of_day": 7.25,
+	"track_name": "Grand Speed Valley GP by SuperM1KE76",
+	"track_surface_degradation": 1.0,
+	"track_surface_grip": 1.0,
+	"tree_color": "00bb1aff",
+	"tree_shade": 0.85,
+	"water_color": "052952ff",
+	"water_shade": 0.5,
+	"workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3844943452"
+}
